@@ -1,0 +1,11 @@
+[project]
+name = "my-gcpchatbot-project"
+version = "0.1.0"
+description = "Simple CLI chatbot using Vertex AI Gemini with conversation history"
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=1.55.0",
+    "python-dotenv>=1.0.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+]
